@@ -1,4 +1,5 @@
 ```sh
+cd /tmp
 git clone https://github.com/bendqh1/thai
 cd DESIRED_DIRECTORY
 find . -type f | wc -l
